@@ -30,7 +30,7 @@ This repository contains:
 
 All screenshots are of the screen saver itself, connected to a test MeshMonitor with 40 nodes, except the first.
 
-**Live demo** at [maxhayim.github.io/screensaver-mesh](https://maxhayim.github.io/screensaver-mesh/), or on [maxhayim.com](https://maxhayim.com)
+**Live demo** on [maxhayim.com](https://maxhayim.com)
 
 ![The Mesh screen saver on maxhayim.com](docs/assets/screenshot.png)
 
